@@ -36,7 +36,7 @@
     "reflect-metadata": "^0.2.2",
     "tweetnacl": "^1.0.3",
     "tweetnacl-util": "^0.15.1",
-    "typeorm": "^0.3.31"
+    "typeorm": "^1.1.4"
   },
   "devDependencies": {
     "@types/crypto-js": "^4.2.2",
@@ -44,7 +44,7 @@
     "@types/node": "^22.10.2",
     "@types/node-cron": "^3.0.11",
     "@typescript-eslint/parser": "8.18.2",
-    "eslint": "^8.56.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-import-resolver-typescript": "^3.7.0",
     "eslint-plugin-import": "^2.31.0",
